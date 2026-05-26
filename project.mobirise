@@ -1,0 +1,174 @@
+{
+  "settings": {
+    "name": "bcsscan",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [
+      {
+        "css": "'Inter Tight', sans-serif",
+        "name": "Inter Tight",
+        "url": "https://fonts.googleapis.com/css?family=Inter+Tight:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i"
+      }
+    ],
+    "favicon": "@PROJECT_PATH@/assets/images/bscscan-favicon.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://bcsscan.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://bcsscan.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "dad48h4etj",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 3,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "BscScan - BNB Explorer | Official Website",
+        "meta_descr": "BscScan, The leading Blockchain Explorer for BNB Smart Chain. How to track transactions, Verify Smart contracts, Monitor wallets, and Analyze DeFi activity.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://bscscan.com/\"><img src=\"@PROJECT_PATH@/assets/images/bscscan-p1.png\" alt=\"bscscan\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vkI00Ig9Bq",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://bscscan.com/\"><img src=\"@PROJECT_PATH@/assets/images/bscscan-p2.png\" alt=\"bscscan\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vkI00YKPWU",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-1"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\"><b><a href=\"https://bscscan.com/\" class=\"text-primary\">BscScan </a>- BNB Explorer | Official Website&nbsp;</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://bscscan.com/\" class=\"text-primary\">BscScan</a>: A Complete Guide to the Binance Smart Chain Explorer</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">In the rapidly evolving world of blockchain technology, transparency and accessibility are essential. Blockchain explorers make it possible for users to verify transactions, monitor wallet activity, and analyze smart contracts in real time. One of the most popular explorers in the crypto ecosystem is BscScan, the leading blockchain explorer for the Binance Smart Chain (BSC), now known as the <a href=\"https://bscscan.com/\" class=\"text-primary\">BNB Smart Chain</a>.<br><br><b>What Is BscScan?<br></b><a href=\"https://bscscan.com/\" class=\"text-primary\">BscScan </a>is a blockchain explorer and analytics platform designed specifically for the BNB Smart Chain. It allows users to search, confirm, and inspect transactions, wallet addresses, smart contracts, tokens, blocks, and other on-chain activities.<br><br>The platform was developed by the same team behind Etherscan, which is widely recognized as one of the most trusted blockchain explorers in the cryptocurrency industry. BscScan provides users with a transparent window into the BNB Smart Chain ecosystem.<br><a href=\"https://bscscan.com/\" class=\"text-primary\">Official website: BscScan</a><br><br><b>Understanding the BNB Smart Chain<br></b>The BNB Smart Chain is a blockchain network created to support smart contracts and decentralized applications (<b>dApps</b>). It operates alongside the BNB Beacon Chain and is designed to offer:<br><b>. </b>Fast transaction speeds , Low transaction fees<br><b>. </b>Compatibility with Ethereum-based applications<br><b>. </b>Support for decentralized finance (<b>DeFi</b>), NFTs, and gaming projects<br>Because of its efficiency and affordability, the BNB Smart Chain has become one of the most widely used blockchain ecosystems globally.<br><br><b>Key Features of BscScan<br>1. Transaction Tracking:-</b><br>One of BscScan’s primary functions is transaction tracking. Users can enter a transaction hash (<b>TxID</b>) into the search bar to view details such as:<br><b>. </b>Sender and receiver addresses , Transaction amount , Gas fees<br><b>. </b>Block confirmation status , Timestamp<br>This feature is especially useful for verifying whether a crypto transfer was completed successfully.<br><br><b>2. Wallet Address Monitoring:-<br></b><a href=\"https://bscscan.com/\" class=\"text-primary\">BscScan </a>allows users to inspect wallet addresses and monitor their activities. By searching a wallet address, users can view:<br><b>. </b>Current token balances , Transaction history , NFT holdings , BEP-20 token transfers<br>This level of transparency helps investors, researchers, and traders analyze blockchain behavior.<br><br><b>3. Smart Contract Verification:-<br></b>Smart contracts are self-executing programs that run on blockchain networks. BscScan provides tools to verify and inspect smart contract code, helping developers and users confirm whether contracts are legitimate and publicly auditable.<br>Verified contracts increase trust because users can review the source code before interacting with decentralized applications.<br><br><b>4. Token Information:-<br></b><a href=\"https://bscscan.com/\" class=\"text-primary\">BscScan </a>maintains extensive records of tokens operating on the BNB Smart Chain, including:<br><b>. </b>Token supply , Holder count , Market activity , Contract addresses<br>This feature is essential for users researching new cryptocurrencies and avoiding fraudulent tokens.<br><br><b>5. Gas Tracker:-<br></b>The gas tracker helps users monitor current network transaction fees. Since gas prices fluctuate based on network activity, BscScan helps users choose optimal transaction times and reduce costs.<br><br><b>6. Yield Farms and DeFi Analytics<br></b>BscScan also offers analytics for decentralized finance platforms, including:<br><b>. </b>Liquidity pools , Yield farming protocols , Token staking activities<br>These tools help users navigate the growing DeFi ecosystem on BNB Smart Chain.<br><br><b>How to Use BscScan<br></b>Using BscScan is relatively simple, even for beginners.<br><b>Step 1: Visit the Website<br></b>Go to the official platform:<br><a href=\"https://bscscan.com/\" class=\"text-primary\">BscScan Official Platform</a><br><b>Step 2: Use the Search Bar<br></b>Enter any of the following into the search bar:<br><b>. </b>Wallet address , Transaction hash , Token contract address , Block number<br><b>. </b>Domain name supported by the platform<br><b>Step 3: Analyze the Data<br></b>After searching, BscScan displays detailed blockchain information related to the query.<br>For example:<br><b>.&nbsp; </b>A wallet search shows balances and transaction history.<br><b>.&nbsp; </b>A transaction search reveals confirmation status and fees.<br><b>.&nbsp; </b>A token search provides supply and holder statistics.<br><b>Why BscScan Matters<br>Transparency<br></b>Blockchain technology is built on transparency, and BscScan plays a critical role by making blockchain data publicly accessible and easy to interpret.<br><b>Security</b><br>Users can verify transactions independently instead of relying solely on exchanges or third parties. This reduces the risk of fraud and misinformation.<br><b>Research and Analysis</b><br>Crypto investors, developers, and analysts use BscScan to study:<br><b>. </b>Whale wallet movements , Token distribution , Smart contract interactions , DeFi activity<br><b>Developer Support<br></b>Developers use <a href=\"https://bscscan.com/\" class=\"text-primary\">BscScan </a>APIs and verification tools to build decentralized applications and improve trust among users.<br>API documentation: BscScan API Docs<br><b>Advantages of BscScan<br></b>Some major advantages include:<br><b>.&nbsp; </b>User-friendly interface , Free public access , Real-time blockchain data<br><b>.&nbsp; </b>Smart contract verification , Extensive token analytics , Developer APIs<br><b>.&nbsp; </b>Multi-chain ecosystem support<br><b>Limitations of BscScan<br></b>Despite its usefulness, BscScan also has some limitations:<br><b>.&nbsp; </b>It only tracks on-chain activity<br><b>.&nbsp; </b>It cannot reverse transactions<br><b>.&nbsp; </b>Users may find technical blockchain data difficult to understand initially<br><b>.&nbsp; </b>Scam tokens can still appear on the network despite transparency tools<br>Therefore, users should always conduct careful research before interacting with unfamiliar projects.<br><br><b><a href=\"https://bscscan.com/\" class=\"text-primary\">BscScan </a>and the Future of Blockchain Analytics<br></b>As blockchain adoption continues to grow, explorers like BscScan will become increasingly important. The demand for transparency, decentralized finance, and smart contract auditing continues to rise across industries.<br>=Future improvements may include:<br><b>.&nbsp; </b>Enhanced analytics dashboards<br><b>.&nbsp; </b>AI-powered blockchain insights<br><b>.&nbsp; </b>Improved scam detection systems<br><b>.&nbsp; </b>Cross-chain transaction tracking<br><b>.&nbsp; </b>Advanced NFT analytics<br>With millions of daily blockchain interactions occurring across decentralized ecosystems, BscScan remains one of the most important tools for navigating the BNB Smart Chain safely and efficiently.<br><br><b>Conclusion<br></b><a href=\"https://bscscan.com/\" class=\"text-primary\">BscScan </a>has established itself as a powerful and reliable blockchain explorer within the BNB Smart Chain ecosystem. It enables users to verify transactions, analyze wallet activity, inspect smart contracts, and explore decentralized applications with transparency and confidence.<br><br>Whether you are a beginner learning about cryptocurrency or an experienced blockchain developer, BscScan provides valuable tools for understanding and interacting with blockchain technology. As decentralized finance and Web3 applications continue expanding, platforms like BscScan will remain central to blockchain transparency and accessibility.</p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vkI023nPCS",
+          "_anchor": "article07-2",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
